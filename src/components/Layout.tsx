@@ -27,7 +27,7 @@ export function Layout({ children }: LayoutProps) {
       <Footer />
 
       {/* Floating WhatsApp direct contact button — visible and animated on all pages */}
-      <div className="fixed bottom-6 right-6 z-40 animate-whatsapp-float">
+      <div className="fixed bottom-4 right-4 z-[2147483647] animate-whatsapp-float">
         <a
           href={SITE_CONFIG.whatsappHref}
           target="_blank"
